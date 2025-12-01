@@ -1,0 +1,10 @@
+{
+  "placeholderImages": [
+    {
+      "id": "proxy-banner",
+      "description": "Abstract network or data flow graphic.",
+      "imageUrl": "https://picsum.photos/seed/proxymaster/1200/300",
+      "imageHint": "network abstract"
+    }
+  ]
+}
